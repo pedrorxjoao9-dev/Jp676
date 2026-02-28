@@ -1,0 +1,224 @@
+[
+  {
+    "id": "082025",
+    "temporada": 1,
+    "mes": "09",
+    "final": 1,
+    "usuarios": [
+      {
+        "id": "557192083133@s.whatsapp.net",
+        "messages": [
+          {
+            "mes": "08",
+            "dias": [
+              {
+                "dia": "08",
+                "dados": {
+                  "msg": 64,
+                  "fig": 1,
+                  "ft": 0,
+                  "vid": 0,
+                  "aud": 0,
+                  "ctt": 0,
+                  "doc": 0,
+                  "loc": 0
+                }
+              },
+              {
+                "dia": "26",
+                "dados": {
+                  "msg": 27,
+                  "fig": 0,
+                  "ft": 0,
+                  "vid": 0,
+                  "aud": 0,
+                  "ctt": 0,
+                  "doc": 0,
+                  "loc": 0
+                }
+              }
+            ]
+          }
+        ],
+        "cmd": [
+          {
+            "name": "menu",
+            "uso": 3
+          },
+          {
+            "name": "perfil",
+            "uso": 2
+          },
+          {
+            "name": "menudono",
+            "uso": 2
+          },
+          {
+            "name": "gerarkeyvipgp",
+            "uso": 2
+          },
+          {
+            "name": "ping2",
+            "uso": 1
+          },
+          {
+            "name": "ping",
+            "uso": 1
+          },
+          {
+            "name": "play",
+            "uso": 2
+          },
+          {
+            "name": "p2",
+            "uso": 1
+          },
+          {
+            "name": "getcase",
+            "uso": 2
+          },
+          {
+            "name": "play2",
+            "uso": 1
+          },
+          {
+            "name": "tm",
+            "uso": 1
+          },
+          {
+            "name": "addads",
+            "uso": 2
+          },
+          {
+            "name": "gerarnick",
+            "uso": 1
+          },
+          {
+            "name": "me",
+            "uso": 2
+          },
+          {
+            "name": "menualuguel",
+            "uso": 1
+          },
+          {
+            "name": "loja",
+            "uso": 2
+          },
+          {
+            "name": "storelist",
+            "uso": 3
+          },
+          {
+            "name": "menulogos",
+            "uso": 1
+          },
+          {
+            "name": "coffecup",
+            "uso": 1
+          },
+          {
+            "name": "leveling",
+            "uso": 1
+          },
+          {
+            "name": "level",
+            "uso": 8
+          },
+          {
+            "name": "rank",
+            "uso": 5
+          }
+        ]
+      },
+      {
+        "id": "559784529259@s.whatsapp.net",
+        "messages": [
+          {
+            "mes": "08",
+            "dias": []
+          }
+        ],
+        "cmd": []
+      },
+      {
+        "id": "559791697240@s.whatsapp.net",
+        "messages": [
+          {
+            "mes": "08",
+            "dias": [
+              {
+                "dia": "08",
+                "dados": {
+                  "msg": 15,
+                  "fig": 2,
+                  "ft": 1,
+                  "vid": 0,
+                  "aud": 0,
+                  "ctt": 0,
+                  "doc": 0,
+                  "loc": 0
+                }
+              }
+            ]
+          }
+        ],
+        "cmd": []
+      },
+      {
+        "id": "639850452849@s.whatsapp.net",
+        "messages": [
+          {
+            "mes": "08",
+            "dias": [
+              {
+                "dia": "08",
+                "dados": {
+                  "msg": 3,
+                  "fig": 0,
+                  "ft": 1,
+                  "vid": 0,
+                  "aud": 0,
+                  "ctt": 0,
+                  "doc": 0,
+                  "loc": 0
+                }
+              },
+              {
+                "dia": "26",
+                "dados": {
+                  "msg": 0,
+                  "fig": 0,
+                  "ft": 0,
+                  "vid": 0,
+                  "aud": 0,
+                  "ctt": 0,
+                  "doc": 0,
+                  "loc": 0
+                }
+              }
+            ]
+          }
+        ],
+        "cmd": []
+      },
+      {
+        "id": "5511986006203@s.whatsapp.net",
+        "messages": [],
+        "cmd": []
+      },
+      {
+        "id": "639466277966@s.whatsapp.net",
+        "messages": [],
+        "cmd": []
+      }
+    ]
+  },
+  {
+    "id": "022026",
+    "temporada": 2,
+    "mes": "02",
+    "final": 2,
+    "usuarios": []
+  }
+]

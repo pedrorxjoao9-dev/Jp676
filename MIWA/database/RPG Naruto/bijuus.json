@@ -1,0 +1,119 @@
+[
+    {
+        "nome": "Shukaku",
+        "caudas": 1,
+        "bonus": {
+            "ataque": 50,
+            "defesa": 70,
+            "chakra": 100
+        },
+        "status": "selvagem",
+        "nivelMinimo": 5,
+        "rankMinimo": "Chunin",
+        "chakraMinimo": 50
+    },
+    {
+        "nome": "Matatabi",
+        "caudas": 2,
+        "bonus": {
+            "ataque": 60,
+            "defesa": 50,
+            "chakra": 120
+        },
+        "status": "selvagem",
+        "nivelMinimo": 7,
+        "rankMinimo": "Chunin",
+        "chakraMinimo": 60
+    },
+    {
+        "nome": "Isobu",
+        "caudas": 3,
+        "bonus": {
+            "ataque": 55,
+            "defesa": 80,
+            "chakra": 130
+        },
+        "status": "selvagem",
+        "nivelMinimo": 9,
+        "rankMinimo": "Chunin",
+        "chakraMinimo": 70
+    },
+    {
+        "nome": "Son Goku",
+        "caudas": 4,
+        "bonus": {
+            "ataque": 80,
+            "defesa": 60,
+            "chakra": 140
+        },
+        "status": "selvagem",
+        "nivelMinimo": 12,
+        "rankMinimo": "Jounin",
+        "chakraMinimo": 80
+    },
+    {
+        "nome": "Kokuo",
+        "caudas": 5,
+        "bonus": {
+            "ataque": 70,
+            "defesa": 90,
+            "chakra": 150
+        },
+        "status": "selvagem",
+        "nivelMinimo": 15,
+        "rankMinimo": "Jounin",
+        "chakraMinimo": 90
+    },
+    {
+        "nome": "Saiken",
+        "caudas": 6,
+        "bonus": {
+            "ataque": 65,
+            "defesa": 100,
+            "chakra": 160
+        },
+        "status": "selvagem",
+        "nivelMinimo": 18,
+        "rankMinimo": "Jounin",
+        "chakraMinimo": 100
+    },
+    {
+        "nome": "Chomei",
+        "caudas": 7,
+        "bonus": {
+            "ataque": 90,
+            "defesa": 70,
+            "chakra": 170
+        },
+        "status": "selvagem",
+        "nivelMinimo": 21,
+        "rankMinimo": "Sannin",
+        "chakraMinimo": 110
+    },
+    {
+        "nome": "Gyuki",
+        "caudas": 8,
+        "bonus": {
+            "ataque": 100,
+            "defesa": 80,
+            "chakra": 180
+        },
+        "status": "selvagem",
+        "nivelMinimo": 25,
+        "rankMinimo": "Sannin",
+        "chakraMinimo": 120
+    },
+    {
+        "nome": "Kurama",
+        "caudas": 9,
+        "bonus": {
+            "ataque": 120,
+            "defesa": 100,
+            "chakra": 200
+        },
+        "status": "selvagem",
+        "nivelMinimo": 30,
+        "rankMinimo": "Sannin",
+        "chakraMinimo": 150
+    }
+]

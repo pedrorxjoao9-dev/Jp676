@@ -1,0 +1,47 @@
+[
+  {
+    "groupId": "120363419816426737@g.us",
+    "horarios": []
+  },
+  {
+    "groupId": "120363390007739188@g.us",
+    "horarios": []
+  },
+  {
+    "groupId": "120363420815852849@g.us",
+    "horarios": [
+      {
+        "id": "200525005534",
+        "func": "open",
+        "hora": "00:56",
+        "dias": 0,
+        "save": "20",
+        "cobrado": true,
+        "adm": "559784279770@s.whatsapp.net"
+      }
+    ]
+  },
+  {
+    "groupId": "120363418618717354@g.us",
+    "horarios": [
+      {
+        "id": "050625015644",
+        "func": "close",
+        "hora": "01:57",
+        "dias": 0,
+        "save": "05",
+        "cobrado": true,
+        "adm": "557191638664@s.whatsapp.net"
+      },
+      {
+        "id": "050625015704",
+        "func": "open",
+        "hora": "01:58",
+        "dias": 0,
+        "save": "05",
+        "cobrado": true,
+        "adm": "557191638664@s.whatsapp.net"
+      }
+    ]
+  }
+]

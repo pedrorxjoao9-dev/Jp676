@@ -1,0 +1,93 @@
+[
+  {
+    "id": "557192083133@s.whatsapp.net",
+    "saldo": 999,
+    "UID": 85595845605,
+    "rg": "08-08-2025",
+    "cortesia": 2,
+    "mm": "08",
+    "keys": [
+      {
+        "key": "R24-26136018720R48R-95884R",
+        "tipo": 2,
+        "tempo": 24,
+        "valor": 0,
+        "cliente": "557192083133@s.whatsapp.net"
+      },
+      {
+        "key": "Q24-26136018720Q48Q-96047Q",
+        "tipo": 2,
+        "tempo": 24,
+        "valor": 0,
+        "cliente": "557192083133@s.whatsapp.net"
+      },
+      {
+        "key": "A24-26136018720A48A-96248A",
+        "tipo": 2,
+        "tempo": 24,
+        "valor": 0,
+        "cliente": "557192083133@s.whatsapp.net"
+      },
+      {
+        "key": "I24-26136018720I48I-96343I",
+        "tipo": 2,
+        "tempo": 24,
+        "valor": 0,
+        "cliente": "557192083133@s.whatsapp.net"
+      },
+      {
+        "key": "A24-26136018720A48A-100944A",
+        "tipo": 2,
+        "tempo": 24,
+        "valor": 0,
+        "cliente": "557192083133@s.whatsapp.net"
+      },
+      {
+        "key": "U24-26136018720U48U-101740U",
+        "tipo": 2,
+        "tempo": 24,
+        "valor": 0,
+        "cliente": "557192083133@s.whatsapp.net"
+      },
+      {
+        "key": "B24-26136018720B48B-282729B",
+        "tipo": 2,
+        "tempo": 24,
+        "valor": 0,
+        "cliente": "557192083133@s.whatsapp.net"
+      },
+      {
+        "key": "B24-26136018720B48B-283564B",
+        "tipo": 2,
+        "tempo": 24,
+        "valor": 0,
+        "cliente": "557192083133@s.whatsapp.net"
+      },
+      {
+        "key": "B24-26136018720B48B-283658B",
+        "tipo": 2,
+        "tempo": 24,
+        "valor": 0,
+        "cliente": "557192083133@s.whatsapp.net"
+      }
+    ]
+  },
+  {
+    "id": "559791697240@s.whatsapp.net",
+    "saldo": 999,
+    "UID": 258554009980,
+    "rg": "10-08-2025",
+    "cortesia": 3,
+    "mm": "08",
+    "keys": []
+  },
+  {
+    "id": "639108059402@s.whatsapp.net",
+    "saldo": 0,
+    "UID": 27921791300,
+    "rg": "15-08-2025",
+    "cortesia": 3,
+    "mm": "08",
+    "keys": []
+  }
+]

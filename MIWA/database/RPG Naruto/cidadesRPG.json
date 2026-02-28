@@ -1,0 +1,58 @@
+[
+  {
+    "nome": "@556182148430 ",
+    "nome2": "@556182148430 ",
+    "prefeito": "Manikas@s.whatsapp.net",
+    "level": 3,
+    "xp": 3000,
+    "moradores": [
+      {
+        "id": "Manikas@s.whatsapp.net",
+        "nome": "usuário",
+        "banco": "NuBank 💜",
+        "registro": {
+          "data": "02/06/2025",
+          "hora": "23:20"
+        },
+        "saldo": 100000,
+        "casa": true,
+        "lv_casa": 3,
+        "veiculo": [
+          {
+            "tipo": "Carro",
+            "velocidade": 2
+          }
+        ],
+        "trabalho": []
+      }
+    ]
+  },
+  {
+    "nome": "Paulo",
+    "nome2": "paulo",
+    "prefeito": "559784279770@s.whatsapp.net",
+    "level": 3,
+    "xp": 3000,
+    "moradores": [
+      {
+        "id": "559784279770@s.whatsapp.net",
+        "nome": "<\\> z E r O input 𝑷𝒂𝒖𝒍𝒐 𝑴𝒐𝒅𝒔 ᴶˢ",
+        "banco": "PagBank 🔰",
+        "registro": {
+          "data": "02/06/2025",
+          "hora": "23:27"
+        },
+        "saldo": 100000,
+        "casa": true,
+        "lv_casa": 3,
+        "veiculo": [
+          {
+            "tipo": "Carro",
+            "velocidade": 2
+          }
+        ],
+        "trabalho": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+S I G A - O S - C O M A N D O S - A B A I X O
+
+1° C O M A N D O
+
+termux-setup-storage
+
+E permite.
+
+2° C O M A N D O
+
+cd /sdcard/MIWA-BETA
+
+cd /sdcard/Download/MIWA-BETA
+
+3° C O M A N D O
+
+sh instalar.sh
+
+Vai precisar digitar y e confirmar toda vez que pedir.
+
+4° C O M A N D O
+
+sh start.sh 
+
+F I M - D O S - C O M A N D O S
+
+Versao a venda completa e editavel + api infinita e 50 reais no pix 
+
+Numero - Kawaki vk7 557191638664
+
+link do nosso canal no whts 
+
+https://whatsapp.com/channel/0029Vb4eUn3FXUuY4v9zdh3P
+
+
+# ® COPYRIGHT BY:KAWAKI VK7

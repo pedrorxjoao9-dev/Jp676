@@ -1,0 +1,51 @@
+[
+  {
+    "id": "RINA V7",
+    "gps": []
+  },
+  {
+    "id": "120363393506496233@g.us",
+    "limite": 4,
+    "validado": true
+  },
+  {
+    "id": "120363361530681344@g.us",
+    "limite": 4,
+    "validado": true
+  },
+  {
+    "id": "120363377947770765@g.us",
+    "limite": 3,
+    "validado": true
+  },
+  {
+    "id": "120363396207366677@g.us",
+    "limite": 4,
+    "validado": true
+  },
+  {
+    "id": "120363352903820391@g.us",
+    "limite": 4,
+    "validado": true
+  },
+  {
+    "id": "120363396378997156@g.us",
+    "limite": 3,
+    "validado": true
+  },
+  {
+    "id": "120363398922998642@g.us",
+    "limite": 3,
+    "validado": true
+  },
+  {
+    "id": "120363386964755202@g.us",
+    "limite": 5,
+    "validado": true
+  },
+  {
+    "id": "120363397554946079@g.us",
+    "limite": 5,
+    "validado": true
+  }
+]

@@ -1,0 +1,34 @@
+const fs = require('fs')
+
+var fotosperfilzin = [
+"https://telegra.ph/file/e29ba1c47112baa7f5447.jpg",
+"https://telegra.ph/file/af6cc429e1bf4cdfbd779.jpg",
+"https://telegra.ph/file/06e0955a139a314ac0427.jpg",
+"https://telegra.ph/file/03571f4b6ca4509924e5b.jpg",
+"https://telegra.ph/file/ee69eabfe6d781e5af5ae.jpg",
+"https://telegra.ph/file/53fae37e06496918523a7.jpg",
+"https://telegra.ph/file/5a223b88e08a97a956e95.jpg",
+"https://telegra.ph/file/a057b76220fdbb28e2b59.jpg",
+"https://telegra.ph/file/3ddb27e5b5a347e9d18c4.jpg",
+"https://telegra.ph/file/9c78746a549c093057987.jpg",
+"https://telegra.ph/file/9891c7142625b2e2de86b.jpg",
+"https://telegra.ph/file/d0c83d2b6d352e5d9ed78.jpg",
+"https://telegra.ph/file/dfcf7250285c56a9fc64f.jpg",
+"https://telegra.ph/file/f3af09da90d1980b0e015.jpg",
+"https://telegra.ph/file/ec05276b00c2d637df454.jpg",
+"https://telegra.ph/file/993eb54d727626ba4e0d2.jpg",
+"https://telegra.ph/file/0460fd7d2436d2f77c2f1.jpg",
+"https://telegra.ph/file/38ac2288eec0aeef62d23.jpg",
+"https://telegra.ph/file/2f66106dd0b48c083884d.jpg",
+"https://telegra.ph/file/43b8c56dc0b749ad5f135.jpg",
+"https://telegra.ph/file/096a478996ea6f6c92cf9.jpg",
+"https://telegra.ph/file/13623bd944efe4731a475.jpg",
+"https://telegra.ph/file/9ddded2c32ab849d930d4.jpg",
+"https://telegra.ph/file/171eaa59738722dcd264d.jpg",
+"https://telegra.ph/file/8112fdc29401b0257728c.jpg",
+"https://telegra.ph/file/560a83a7e72d39c2098a2.jpg",
+"https://telegra.ph/file/9c940154fb6d4a5818a39.jpg",
+"https://telegra.ph/file/23b11405dbfa17017dfce.jpg",
+"https://telegra.ph/file/8ffc0da2202aaca90b1f7.jpg"
+]
+module.exports = { fotosperfilzin }

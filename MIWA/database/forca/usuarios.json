@@ -1,0 +1,112 @@
+[
+  {
+    "id": "559292933177@s.whatsapp.net",
+    "dados": {
+      "acertos": 8,
+      "erros": 12,
+      "corretor": 0,
+      "jogos": 43,
+      "partidas": [
+        {
+          "id": "05062024210142",
+          "letras_acertadas": 7,
+          "letras_erradas": 1
+        },
+        {
+          "id": "05062024210302",
+          "letras_acertadas": 5,
+          "letras_erradas": 0
+        },
+        {
+          "id": "05062024210501",
+          "letras_acertadas": 3,
+          "letras_erradas": 0
+        },
+        {
+          "id": "05062024210529",
+          "letras_acertadas": 3,
+          "letras_erradas": 1
+        },
+        {
+          "id": "05062024224741",
+          "letras_acertadas": 3,
+          "letras_erradas": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "555195939313@s.whatsapp.net",
+    "dados": {
+      "acertos": 0,
+      "erros": 0,
+      "corretor": 0,
+      "jogos": 1,
+      "partidas": [
+        {
+          "id": "05062024003841",
+          "letras_acertadas": 0,
+          "letras_erradas": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "555190006412@s.whatsapp.net",
+    "dados": {
+      "acertos": 1,
+      "erros": 1,
+      "corretor": 0,
+      "jogos": 31,
+      "partidas": [
+        {
+          "id": "05062024225009",
+          "letras_acertadas": 9,
+          "letras_erradas": 1
+        },
+        {
+          "id": "10062024042016",
+          "letras_acertadas": 9,
+          "letras_erradas": 0
+        },
+        {
+          "id": "10062024042424",
+          "letras_acertadas": 10,
+          "letras_erradas": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "559988064716@s.whatsapp.net",
+    "dados": {
+      "acertos": 0,
+      "erros": 0,
+      "corretor": 0,
+      "jogos": 3,
+      "partidas": [
+        {
+          "id": "10062024042751",
+          "letras_acertadas": 2,
+          "letras_erradas": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "557192083133@s.whatsapp.net",
+    "dados": {
+      "acertos": 0,
+      "erros": 0,
+      "corretor": 0,
+      "jogos": 2,
+      "partidas": [
+        {
+          "id": "18092025212922",
+          "letras_acertadas": 2,
+          "letras_erradas": 0
+        }
+      ]
+    }
+  }
+]

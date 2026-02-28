@@ -1,0 +1,454 @@
+[
+  {
+    "pais": "País do Fogo",
+    "nome": "Konohagakure",
+    "nome2": "konohagakure",
+    "kage": "5591697240@s.whatsapp.net",
+    "level": 3,
+    "xp": 3000,
+    "impostos": 0.1,
+    "cofre": 0,
+    "populacaoMax": 30,
+    "recursos": {
+      "madeira": 2000,
+      "pedra": 1000,
+      "ouro": 500
+    },
+    "npcs": [
+      {
+        "nome": "Naruto Uzumaki",
+        "cla": "Uzumaki",
+        "stats": {
+          "chakra": 200,
+          "força": 80,
+          "precisão": 60,
+          "resistência": 90,
+          "inteligência": 70
+        },
+        "rank": "Hokage",
+        "jutsus": [
+          "Rasengan",
+          "Kage Bunshin no Jutsu"
+        ],
+        "bijuu": "Kurama"
+      },
+      {
+        "nome": "Sasuke Uchiha",
+        "cla": "Uchiha",
+        "stats": {
+          "chakra": 150,
+          "força": 70,
+          "precisão": 80,
+          "genjutsu": 90
+        },
+        "rank": "Jounin",
+        "jutsus": [
+          "Chidori",
+          "Katon: Goukakyuu no Jutsu"
+        ]
+      },
+      {
+        "nome": "Sakura Haruno",
+        "cla": "Nenhum",
+        "stats": {
+          "chakra": 100,
+          "força": 90,
+          "precisão": 60,
+          "resistência": 70
+        },
+        "rank": "Jounin",
+        "jutsus": [
+          "Byakugo no Jutsu"
+        ]
+      },
+      {
+        "nome": "Kakashi Hatake",
+        "cla": "Hatake",
+        "stats": {
+          "chakra": 120,
+          "força": 60,
+          "precisão": 80,
+          "inteligência": 90
+        },
+        "rank": "Jounin",
+        "jutsus": [
+          "Chidori",
+          "Kamui"
+        ]
+      },
+      {
+        "nome": "Tsunade Senju",
+        "cla": "Senju",
+        "stats": {
+          "chakra": 130,
+          "força": 95,
+          "precisão": 60,
+          "resistência": 80
+        },
+        "rank": "Sannin",
+        "jutsus": [
+          "Byakugo no Jutsu"
+        ]
+      },
+      {
+        "nome": "Jiraiya",
+        "cla": "Nenhum",
+        "stats": {
+          "chakra": 140,
+          "força": 70,
+          "precisão": 70,
+          "inteligência": 85
+        },
+        "rank": "Sannin",
+        "jutsus": [
+          "Rasengan",
+          "Gamayu Endan"
+        ],
+        "status": "morto"
+      },
+      {
+        "nome": "Hiruzen Sarutobi",
+        "cla": "Sarutobi",
+        "stats": {
+          "chakra": 120,
+          "força": 60,
+          "precisão": 70,
+          "inteligência": 90
+        },
+        "rank": "Hokage",
+        "jutsus": [
+          "Shiki Fujin"
+        ],
+        "status": "morto"
+      },
+      {
+        "nome": "Minato Namikaze",
+        "cla": "Namikaze",
+        "stats": {
+          "chakra": 130,
+          "força": 60,
+          "precisão": 90,
+          "velocidade": 95
+        },
+        "rank": "Hokage",
+        "jutsus": [
+          "Hiraishin no Jutsu"
+        ],
+        "status": "morto"
+      },
+      {
+        "nome": "Shikamaru Nara",
+        "cla": "Nara",
+        "stats": {
+          "chakra": 80,
+          "força": 50,
+          "precisão": 60,
+          "inteligência": 95
+        },
+        "rank": "Jounin",
+        "jutsus": [
+          "Kage Mane no Jutsu"
+        ]
+      },
+      {
+        "nome": "Ino Yamanaka",
+        "cla": "Yamanaka",
+        "stats": {
+          "chakra": 70,
+          "força": 40,
+          "precisão": 60,
+          "inteligência": 80
+        },
+        "rank": "Chunin",
+        "jutsus": [
+          "Shintenshin no Jutsu"
+        ]
+      },
+      {
+        "nome": "Choji Akimichi",
+        "cla": "Akimichi",
+        "stats": {
+          "chakra": 80,
+          "força": 80,
+          "precisão": 50,
+          "resistência": 70
+        },
+        "rank": "Chunin",
+        "jutsus": [
+          "Baika no Jutsu"
+        ]
+      },
+      {
+        "nome": "Hinata Hyuuga",
+        "cla": "Hyuuga",
+        "stats": {
+          "chakra": 90,
+          "força": 50,
+          "precisão": 70,
+          "visão": 80
+        },
+        "rank": "Chunin",
+        "jutsus": [
+          "Punho Gentil"
+        ]
+      },
+      {
+        "nome": "Neji Hyuuga",
+        "cla": "Hyuuga",
+        "stats": {
+          "chakra": 100,
+          "força": 60,
+          "precisão": 80,
+          "visão": 85
+        },
+        "rank": "Jounin",
+        "jutsus": [
+          "Hakkesho Kaiten"
+        ],
+        "status": "morto"
+      },
+      {
+        "nome": "Kiba Inuzuka",
+        "cla": "Inuzuka",
+        "stats": {
+          "chakra": 70,
+          "força": 60,
+          "precisão": 60,
+          "velocidade": 70
+        },
+        "rank": "Chunin",
+        "jutsus": [
+          "Gatsuga"
+        ]
+      },
+      {
+        "nome": "Shino Aburame",
+        "cla": "Aburame",
+        "stats": {
+          "chakra": 80,
+          "força": 50,
+          "precisão": 60,
+          "rastreamento": 80
+        },
+        "rank": "Chunin",
+        "jutsus": [
+          "Mushikame no Jutsu"
+        ]
+      },
+      {
+        "nome": "Rock Lee",
+        "cla": "Nenhum",
+        "stats": {
+          "chakra": 50,
+          "força": 80,
+          "precisão": 70,
+          "velocidade": 90
+        },
+        "rank": "Chunin",
+        "jutsus": [
+          "Konoha Senpu"
+        ]
+      },
+      {
+        "nome": "Might Guy",
+        "cla": "Nenhum",
+        "stats": {
+          "chakra": 60,
+          "força": 90,
+          "precisão": 70,
+          "velocidade": 95
+        },
+        "rank": "Jounin",
+        "jutsus": [
+          "Hachimon Tonko"
+        ]
+      },
+      {
+        "nome": "Tenten",
+        "cla": "Nenhum",
+        "stats": {
+          "chakra": 60,
+          "força": 50,
+          "precisão": 80,
+          "resistência": 60
+        },
+        "rank": "Chunin",
+        "jutsus": [
+          "Armas Seladas"
+        ]
+      },
+      {
+        "nome": "Boruto Uzumaki",
+        "cla": "Uzumaki",
+        "stats": {
+          "chakra": 90,
+          "força": 60,
+          "precisão": 70,
+          "velocidade": 80
+        },
+        "rank": "Genin",
+        "jutsus": [
+          "Rasengan"
+        ]
+      },
+      {
+        "nome": "Sarada Uchiha",
+        "cla": "Uchiha",
+        "stats": {
+          "chakra": 80,
+          "força": 60,
+          "precisão": 75,
+          "genjutsu": 70
+        },
+        "rank": "Genin",
+        "jutsus": [
+          "Katon: Goukakyuu no Jutsu"
+        ]
+      },
+      {
+        "nome": "Mitsuki",
+        "cla": "Nenhum",
+        "stats": {
+          "chakra": 90,
+          "força": 60,
+          "precisão": 70,
+          "inteligência": 80
+        },
+        "rank": "Genin",
+        "jutsus": [
+          "Modo Sábio"
+        ]
+      },
+      {
+        "nome": "Kawaki",
+        "cla": "Nenhum",
+        "stats": {
+          "chakra": 100,
+          "força": 80,
+          "precisão": 70,
+          "resistência": 80
+        },
+        "rank": "Nenhum",
+        "jutsus": [
+          "Karma"
+        ]
+      },
+      {
+        "nome": "Ninja de Konoha 1",
+        "cla": "Nenhum",
+        "stats": {
+          "chakra": 40,
+          "força": 40,
+          "precisão": 40,
+          "resistência": 40
+        },
+        "rank": "Genin",
+        "jutsus": [
+          "Bunshin no Jutsu"
+        ],
+        "figurante": true
+      },
+      {
+        "nome": "Chunin da Guarda",
+        "cla": "Nenhum",
+        "stats": {
+          "chakra": 50,
+          "força": 50,
+          "precisão": 50,
+          "resistência": 50
+        },
+        "rank": "Chunin",
+        "jutsus": [
+          "Kawarimi no Jutsu"
+        ],
+        "figurante": true
+      },
+      {
+        "nome": "Mercador de Konoha",
+        "cla": "Nenhum",
+        "stats": {
+          "chakra": 10,
+          "força": 20,
+          "precisão": 20,
+          "resistência": 20
+        },
+        "rank": "Civil",
+        "jutsus": [],
+        "figurante": true
+      }
+    ],
+    "moradores": [
+      {
+        "id": "5591697240@s.whatsapp.net",
+        "nome": "usuário",
+        "banco": "Banco do Brasil 🔅",
+        "cla": "Aburame",
+        "kekkeiGenkai": "Controle de Insetos",
+        "habilidades": [
+          "Ninjutsu"
+        ],
+        "registro": {
+          "data": "29/06/2025",
+          "hora": "14:25"
+        },
+        "saldo": 100000,
+        "casa": true,
+        "lv_casa": 3,
+        "inventarioMax": 5,
+        "veiculo": [
+          {
+            "tipo": "Cavalo",
+            "velocidade": 2,
+            "durabilidade": 100
+          }
+        ],
+        "trabalho": [],
+        "inventario": [],
+        "nivel": 1,
+        "xp": 0,
+        "chakra": 20,
+        "stats": {
+          "chakra": 20,
+          "rastreamento": 20
+        },
+        "rank": "Genin",
+        "bijuu": null,
+        "jutsus": []
+      },
+      {
+        "id": "559791697240@s.whatsapp.net",
+        "nome": "Boruto",
+        "banco": "NuBank 💜",
+        "cla": "Uchiha",
+        "kekkeiGenkai": "Sharingan",
+        "habilidades": [
+          "Ninjutsu",
+          "Genjutsu",
+          "Katon"
+        ],
+        "registro": {
+          "data": "29/06/2025",
+          "hora": "14:26"
+        },
+        "saldo": 0,
+        "casa": false,
+        "lv_casa": 0,
+        "inventarioMax": 0,
+        "veiculo": [],
+        "trabalho": [],
+        "inventario": [],
+        "nivel": 1,
+        "xp": 0,
+        "chakra": 50,
+        "stats": {
+          "chakra": 50,
+          "precisão": 20,
+          "genjutsu": 30
+        },
+        "rank": "Genin",
+        "bijuu": null,
+        "jutsus": []
+      }
+    ]
+  }
+]

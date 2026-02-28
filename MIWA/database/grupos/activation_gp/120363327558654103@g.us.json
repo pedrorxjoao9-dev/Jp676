@@ -1,0 +1,69 @@
+[
+  {
+    "name": "𝚁𝙸𝙽𝙰 𝙱𝙾𝚃",
+    "groupId": "120363327558654103@g.us",
+    "x9": true,
+    "antiimg": false,
+    "antivideo": false,
+    "antiaudio": false,
+    "antisticker": false,
+    "antidoc": false,
+    "antictt": false,
+    "antiloc": false,
+    "antilinkgp": false,
+    "antilinkhard": false,
+    "antilinkeasy": false,
+    "antifake": false,
+    "antiporn": false,
+    "Odelete": false,
+    "antispam": false,
+    "antinotas": false,
+    "anticatalogo": false,
+    "visuUnica": true,
+    "registrarFIGUS": false,
+    "soadm": false,
+    "listanegra": [],
+    "advertir": [],
+    "prefixos": [
+      "!"
+    ],
+    "advertir2": [],
+    "legenda_estrangeiro": "0",
+    "legenda_documento": "0",
+    "legenda_video": "0",
+    "legenda_imagem": "0",
+    "multiprefix": false,
+    "ausentes": [],
+    "ANTI_DDD": {
+      "active": false,
+      "listaProibidos": []
+    },
+    "antipalavrao": {
+      "active": false,
+      "palavras": []
+    },
+    "limitec": {
+      "active": false,
+      "quantidade": null
+    },
+    "wellcome": [
+      {
+        "bemvindo1": true,
+        "legendabv": "【᯽𒋨📷:𝑆𝑒 𝑎𝑝𝑟𝑒𝑠𝑒𝑛𝑡𝑒 𝑙𝑖𝑥𝑜🌚»°】\n𒋨·࣭࣪̇🔥ɴᴏᴍᴇ:\n𒋨·࣭࣪̇🔥ɪᴅᴀᴅᴇ:\n𒋨·࣭࣪̇🔥ʀᴀʙᴀ:\n*Aᴘʀᴇsᴇɴᴛᴇ-sᴇ sᴇ ǫᴜɪsᴇʀ.*\n𝙏𝘼𝙂𝙎➭᜔ׂ࠭ ⁸₈⁸|𝟖𝟖𝟖|𝟠𝟠𝟠| ེི⁸⁸⁸\n ──╌╌╌┈⊰★⊱┈╌╌╌┈─\n❌ ENTROU NO \nGRUPO INTERAJA, NÃO PRECISAMOS DE ENFEITES,INATIVOS\n SERA REMOVIDO ❌* \n\n/﹋<,︻╦╤─ ҉ - -----💥 \n/﹋ 🅴 🅱🅴🅼 🆅🅸🅽🅳🅾 🆂🅴🆄 🅵🅸🅻🅷🅾 🅳🅰 🅿🆄🆃🅰",
+        "legendasaiu": " menos uma puta no grupo"
+      },
+      {
+        "bemvindo2": false,
+        "legendabv": "Olá #numerodele#, seja bem vindo (a) ao grupo: #nomedogp#",
+        "legendasaiu": 0
+      }
+    ],
+    "simi1": false,
+    "autosticker": false,
+    "autoresposta": true,
+    "jogos": true,
+    "level": true,
+    "bangp": false,
+    "modo_rpg": false
+  }
+]

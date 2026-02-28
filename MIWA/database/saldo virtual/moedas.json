@@ -1,0 +1,191 @@
+[
+  {
+    "id": "559791697240@s.whatsapp.net",
+    "saldo": 89580,
+    "UID": 305390864138,
+    "rg": "25-04-2025",
+    "cortesia": 4,
+    "mm": "04",
+    "keys": [
+      {
+        "key": "B720-957319394329B1440B-421638B",
+        "tipo": 1,
+        "tempo": 720,
+        "valor": 15,
+        "cliente": "559791697240@s.whatsapp.net"
+      },
+      {
+        "key": "sasuke",
+        "rq": 10000,
+        "cliente": "559791697240@s.whatsapp.net"
+      },
+      {
+        "key": "teste",
+        "rq": 25000,
+        "cliente": "559791697240@s.whatsapp.net"
+      },
+      {
+        "key": "teste34",
+        "rq": 0,
+        "cliente": "559791697240@s.whatsapp.net"
+      },
+      {
+        "key": "teste1",
+        "rq": 5000,
+        "cliente": "559791697240@s.whatsapp.net"
+      },
+      {
+        "key": "Boruto",
+        "rq": 5000,
+        "cliente": "559791697240@s.whatsapp.net"
+      }
+    ]
+  },
+  {
+    "id": "5597984279770@s.whatsapp.net",
+    "saldo": 100,
+    "UID": 414806667528,
+    "rg": "25-04-2025",
+    "cortesia": 4,
+    "mm": "04",
+    "keys": []
+  },
+  {
+    "id": "97577579766@s.whatsapp.net",
+    "saldo": 0,
+    "UID": 328705388112,
+    "rg": "25-04-2025",
+    "cortesia": 4,
+    "mm": "04",
+    "keys": []
+  },
+  {
+    "id": "5511986158187@s.whatsapp.net",
+    "saldo": 0,
+    "UID": 434571232018,
+    "rg": "25-04-2025",
+    "cortesia": 4,
+    "mm": "04",
+    "keys": []
+  },
+  {
+    "id": "557191638664@s.whatsapp.net",
+    "saldo": 23,
+    "UID": 240619137564,
+    "rg": "16-05-2025",
+    "cortesia": 3,
+    "mm": "05",
+    "keys": [
+      {
+        "key": "teste",
+        "rq": 2000,
+        "cliente": "557191638664@s.whatsapp.net"
+      }
+    ]
+  },
+  {
+    "id": "554199504724@s.whatsapp.net",
+    "saldo": 45,
+    "UID": 184416040698,
+    "rg": "18-05-2025",
+    "cortesia": 3,
+    "mm": "05",
+    "keys": [
+      {
+        "key": "RafaXk",
+        "rq": 5000,
+        "cliente": "554199504724@s.whatsapp.net"
+      }
+    ]
+  },
+  {
+    "id": "556384923082@s.whatsapp.net",
+    "saldo": 89800,
+    "UID": 171774601330,
+    "rg": "18-05-2025",
+    "cortesia": 3,
+    "mm": "05",
+    "keys": []
+  },
+  {
+    "id": "559991993622@s.whatsapp.net",
+    "saldo": 0,
+    "UID": 194078897920,
+    "rg": "21-05-2025",
+    "cortesia": 3,
+    "mm": "05",
+    "keys": []
+  },
+  {
+    "id": "558791200410@s.whatsapp.net",
+    "saldo": 0,
+    "UID": 193854658236,
+    "rg": "21-05-2025",
+    "cortesia": 3,
+    "mm": "05",
+    "keys": []
+  },
+  {
+    "id": "5521967097434@s.whatsapp.net",
+    "saldo": 1,
+    "UID": 469605862551,
+    "rg": "28-05-2025",
+    "cortesia": 3,
+    "mm": "05",
+    "keys": []
+  },
+  {
+    "id": "120363391979063389@newsletter",
+    "saldo": 0,
+    "UID": 191789657774,
+    "rg": "29-05-2025",
+    "cortesia": 3,
+    "mm": "05",
+    "keys": []
+  },
+  {
+    "id": "557199556974@s.whatsapp.net",
+    "saldo": 0,
+    "UID": 521221189829,
+    "rg": "29-05-2025",
+    "cortesia": 3,
+    "mm": "05",
+    "keys": []
+  },
+  {
+    "id": "559392368174@s.whatsapp.net",
+    "saldo": 0,
+    "UID": 397995669280,
+    "rg": "29-06-2025",
+    "cortesia": 2,
+    "mm": "06",
+    "keys": []
+  },
+  {
+    "id": "5521973150941@s.whatsapp.net",
+    "saldo": 0,
+    "UID": 72915210050,
+    "rg": "05-07-2025",
+    "cortesia": 1,
+    "mm": "07",
+    "keys": []
+  },
+  {
+    "id": "559884748064@s.whatsapp.net",
+    "saldo": 0,
+    "UID": 225059331240,
+    "rg": "11-07-2025",
+    "cortesia": 1,
+    "mm": "07",
+    "keys": []
+  },
+  {
+    "id": "5511956793170@s.whatsapp.net",
+    "saldo": 0,
+    "UID": 254151967797,
+    "rg": "11-07-2025",
+    "cortesia": 1,
+    "mm": "07",
+    "keys": []
+  }
+]

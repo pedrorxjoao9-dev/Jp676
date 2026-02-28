@@ -1,0 +1,209 @@
+[
+  {
+    "id": "082025",
+    "temporada": 1,
+    "mes": "08",
+    "final": 2,
+    "usuarios": [
+      {
+        "id": "557192083133@s.whatsapp.net",
+        "messages": [
+          {
+            "mes": "08",
+            "dias": [
+              {
+                "dia": "16",
+                "dados": {
+                  "msg": 36,
+                  "fig": 0,
+                  "ft": 1,
+                  "vid": 0,
+                  "aud": 3,
+                  "ctt": 0,
+                  "doc": 0,
+                  "loc": 0
+                }
+              },
+              {
+                "dia": "17",
+                "dados": {
+                  "msg": 131,
+                  "fig": 0,
+                  "ft": 4,
+                  "vid": 0,
+                  "aud": 5,
+                  "ctt": 0,
+                  "doc": 0,
+                  "loc": 0
+                }
+              }
+            ]
+          }
+        ],
+        "cmd": [
+          {
+            "name": "menu",
+            "uso": 17
+          },
+          {
+            "name": "rr",
+            "uso": 10
+          },
+          {
+            "name": "logomenu",
+            "uso": 2
+          },
+          {
+            "name": "fotomenu",
+            "uso": 2
+          },
+          {
+            "name": "comandos",
+            "uso": 4
+          },
+          {
+            "name": "play",
+            "uso": 6
+          },
+          {
+            "name": "ping",
+            "uso": 5
+          },
+          {
+            "name": "ping2",
+            "uso": 1
+          },
+          {
+            "name": "p2",
+            "uso": 5
+          },
+          {
+            "name": "perfil",
+            "uso": 1
+          },
+          {
+            "name": "playvideo",
+            "uso": 1
+          },
+          {
+            "name": "dados",
+            "uso": 1
+          },
+          {
+            "name": "me",
+            "uso": 1
+          },
+          {
+            "name": "logoping",
+            "uso": 1
+          },
+          {
+            "name": "menudono",
+            "uso": 1
+          },
+          {
+            "name": "setpgp",
+            "uso": 1
+          },
+          {
+            "name": "setcofc",
+            "uso": 1
+          },
+          {
+            "name": "infodono",
+            "uso": 2
+          },
+          {
+            "name": "criador",
+            "uso": 3
+          }
+        ]
+      },
+      {
+        "id": "559791697240@s.whatsapp.net",
+        "messages": [
+          {
+            "mes": "08",
+            "dias": [
+              {
+                "dia": "16",
+                "dados": {
+                  "msg": 15,
+                  "fig": 0,
+                  "ft": 0,
+                  "vid": 0,
+                  "aud": 0,
+                  "ctt": 0,
+                  "doc": 0,
+                  "loc": 0
+                }
+              },
+              {
+                "dia": "17",
+                "dados": {
+                  "msg": 78,
+                  "fig": 7,
+                  "ft": 2,
+                  "vid": 0,
+                  "aud": 0,
+                  "ctt": 0,
+                  "doc": 0,
+                  "loc": 0
+                }
+              }
+            ]
+          }
+        ],
+        "cmd": []
+      },
+      {
+        "id": "5511986006203@s.whatsapp.net",
+        "messages": [
+          {
+            "mes": "08",
+            "dias": [
+              {
+                "dia": "17",
+                "dados": {
+                  "msg": 29,
+                  "fig": 0,
+                  "ft": 2,
+                  "vid": 3,
+                  "aud": 1,
+                  "ctt": 0,
+                  "doc": 0,
+                  "loc": 0
+                }
+              }
+            ]
+          }
+        ],
+        "cmd": []
+      },
+      {
+        "id": "559493028715@s.whatsapp.net",
+        "messages": [
+          {
+            "mes": "08",
+            "dias": [
+              {
+                "dia": "17",
+                "dados": {
+                  "msg": 6,
+                  "fig": 0,
+                  "ft": 1,
+                  "vid": 1,
+                  "aud": 0,
+                  "ctt": 0,
+                  "doc": 0,
+                  "loc": 0
+                }
+              }
+            ]
+          }
+        ],
+        "cmd": []
+      }
+    ]
+  }
+]

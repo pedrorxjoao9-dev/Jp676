@@ -1,0 +1,50 @@
+[
+  {
+    "usu1": "559791697240@s.whatsapp.net",
+    "usu2": "556182148430",
+    "namorando": true,
+    "namoro": {
+      "segundo": "16",
+      "minuto": "55",
+      "hora": "17",
+      "day": "19",
+      "mm": "07",
+      "year": "2025",
+      "niver": "19/07/2025"
+    },
+    "casado": true,
+    "casamento": {
+      "segundo": "19",
+      "minuto": "01",
+      "hora": "18",
+      "day": "19",
+      "mm": "07",
+      "year": "2025",
+      "niver": "19/09/2025"
+    }
+  },
+  {
+    "usu1": "556182148430@s.whatsapp.net",
+    "usu2": "559791697240",
+    "namorando": true,
+    "namoro": {
+      "segundo": "16",
+      "minuto": "55",
+      "hora": "17",
+      "day": "19",
+      "mm": "07",
+      "year": "2025",
+      "niver": "19/07/2025"
+    },
+    "casado": true,
+    "casamento": {
+      "segundo": "19",
+      "minuto": "01",
+      "hora": "18",
+      "day": "19",
+      "mm": "07",
+      "year": "2025",
+      "niver": "19/09/2025"
+    }
+  }
+]

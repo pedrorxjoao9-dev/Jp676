@@ -1,0 +1,139 @@
+[
+  {
+    "nome": "Katon: Goukakyuu no Jutsu",
+    "tipo": "Ninjutsu",
+    "elemento": "Katon",
+    "custo": {
+      "chakra": 20,
+      "ryō": 2000
+    },
+    "requisitos": {
+      "cla": [
+        "Uchiha",
+        "Sarutobi"
+      ],
+      "nivel": 3
+    },
+    "dano": 30
+  },
+  {
+    "nome": "Rasengan",
+    "tipo": "Ninjutsu",
+    "elemento": "Nenhum",
+    "custo": {
+      "chakra": 30,
+      "ryō": 5000
+    },
+    "requisitos": {
+      "cla": [
+        "Uzumaki",
+        "Namikaze"
+      ],
+      "nivel": 5
+    },
+    "dano": 40
+  },
+  {
+    "nome": "Chidori",
+    "tipo": "Ninjutsu",
+    "elemento": "Raiton",
+    "custo": {
+      "chakra": 25,
+      "ryō": 4000
+    },
+    "requisitos": {
+      "cla": [
+        "Hatake",
+        "Uchiha"
+      ],
+      "nivel": 4
+    },
+    "dano": 35
+  },
+  {
+    "nome": "Punho Gentil",
+    "tipo": "Taijutsu",
+    "elemento": "Nenhum",
+    "custo": {
+      "chakra": 15,
+      "ryō": 1500
+    },
+    "requisitos": {
+      "cla": "Hyuuga",
+      "nivel": 2
+    },
+    "dano": 20
+  },
+  {
+    "nome": "Kage Mane no Jutsu",
+    "tipo": "Ninjutsu",
+    "elemento": "Nenhum",
+    "custo": {
+      "chakra": 20,
+      "ryō": 2000
+    },
+    "requisitos": {
+      "cla": "Nara",
+      "nivel": 3
+    },
+    "dano": 10,
+    "efeito": "Imobilizar"
+  },
+  {
+    "nome": "Shintenshin no Jutsu",
+    "tipo": "Genjutsu",
+    "elemento": "Nenhum",
+    "custo": {
+      "chakra": 20,
+      "ryō": 2000
+    },
+    "requisitos": {
+      "cla": "Yamanaka",
+      "nivel": 3
+    },
+    "dano": 0,
+    "efeito": "Controle Mental"
+  },
+  {
+    "nome": "Baika no Jutsu",
+    "tipo": "Taijutsu",
+    "elemento": "Nenhum",
+    "custo": {
+      "chakra": 15,
+      "ryō": 1500
+    },
+    "requisitos": {
+      "cla": "Akimichi",
+      "nivel": 2
+    },
+    "dano": 25
+  },
+  {
+    "nome": "Gatsuga",
+    "tipo": "Taijutsu",
+    "elemento": "Nenhum",
+    "custo": {
+      "chakra": 15,
+      "ryō": 1500
+    },
+    "requisitos": {
+      "cla": "Inuzuka",
+      "nivel": 2
+    },
+    "dano": 20
+  },
+  {
+    "nome": "Mushikame no Jutsu",
+    "tipo": "Ninjutsu",
+    "elemento": "Nenhum",
+    "custo": {
+      "chakra": 20,
+      "ryō": 2000
+    },
+    "requisitos": {
+      "cla": "Aburame",
+      "nivel": 3
+    },
+    "dano": 15
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "558189728863@s.whatsapp.net",
+    "tempo": {
+      "dias": 29,
+      "total": 30,
+      "save": "24"
+    },
+    "infinito": false,
+    "advenced": false,
+    "afk": {
+      "auto": {
+        "funcao": true,
+        "horas": 4,
+        "save": {
+          "hora": "21",
+          "dia": "20",
+          "mes": "09",
+          "ano": "2025"
+        }
+      },
+      "dados": []
+    }
+  }
+]

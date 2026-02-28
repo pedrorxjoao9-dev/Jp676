@@ -1,0 +1,50 @@
+{
+  "ID": "18092025212951",
+  "title": "país",
+  "nome": "Austrália",
+  "desc": "lar dos cangurus",
+  "erros": 0,
+  "letras": [],
+  "resultado": [
+    {
+      "words": [
+        {
+          "letra": "A",
+          "acertou": false
+        },
+        {
+          "letra": "u",
+          "acertou": false
+        },
+        {
+          "letra": "s",
+          "acertou": false
+        },
+        {
+          "letra": "t",
+          "acertou": false
+        },
+        {
+          "letra": "r",
+          "acertou": false
+        },
+        {
+          "letra": "á",
+          "acertou": false
+        },
+        {
+          "letra": "l",
+          "acertou": false
+        },
+        {
+          "letra": "i",
+          "acertou": false
+        },
+        {
+          "letra": "a",
+          "acertou": false
+        }
+      ]
+    }
+  ]
+}
