@@ -2240,96 +2240,64 @@ case '105,37,230,86,177,215,63,153,154,56,132,142,227,50,4,82,229,94,126,218,37,
 switch(command) {
 
 case 'menu':
-  if (isButtons) {
+  try {
     await miwa.sendMessage(from, { react: { text: '🩵', key: info.key } });
+    
+    const menuText = `⟅✨ 𝐁𝐄𝐌-𝑽𝑰𝑵𝑫𝑶 (𝐀) , ${pushname}! 🌸✨⟆
+┏╾ׁ═✿࡙╾ᷓ═╼֡͜❀⃘໋֢֓🩵⃘໋ᩚ᳕֢֓❀֡͜╾═╼࡙ᷓ✿࡙═╼┓
+┃࣪ ╭┈ׅ᳝┉۪࣮᪲۟۫─ׅ͚᷂࠭━⵿໋݊┅᮫ׅ᳝۫🩵࣭࣪࣪┅⵿᳝۟━໋ׅ࣪࣪─໋͚ׅ۪֘┉᳝᪲┈᩿࣪╮
+┃࣪ ┃֪࣪ׄ🩵 ్మాై𝚄𝚂𝙴𝚁: ${pushname}
+┃࣪ ┃֪࣪ׄ❄️ ్మాై𝙽𝙾𝙼𝙴: ${NomeDoBot}
+┃࣪ ┃֪࣪ׄ🤴 ్మాై𝙳𝙾𝙽𝙾: ${ownerName} 
+┃࣪ ┃֪࣪ׄ🦠 ్మాై𝙿𝚁𝙴𝙵𝙸𝚇𝙾: [ ${prefix} ]
+┃࣪ ┃֪࣪ׄ🤖 ್మాై𝚅𝙴𝚁𝚂𝙰̃𝙾: ${versão}
+┃࣪ ┃֪࣪ׄ📱 ్మాై𝙳𝙰𝚃𝙰: ${date}
+┃࣪ ┃֪࣪ׄ⏰ ్మాై𝙷𝙾𝚁𝙰: ${hora}
+┃࣪ ┃֪࣪ׄ💎 ్మాై𝚅𝙸𝙿?: ${isChpremium}
+┃࣪ ╰┈ׅׅ┉۪࣮᪲۟۫─ׅ͚᷂࠭━⵿໋݊┅᮫ׅ᳝۫۟🩵࣭࣪࣪┅⵿᳝۟━໋ׅ࣪࣪─໋͚ׅ۪֘┉᳝᪲┈᩿࣪╯
+┗╾ׁ═✿࡙╾ᷓ═╼֡͜❀⃘໋֢֓🩵⃘໋ᩚ᳕֢֓❀֡͜╾═╼࡙ᷓ✿࡙═╼┛
+
+*📋 MENUS DISPONÍVEIS:*
+• ${prefix}menub - Menu Básico
+• ${prefix}menup - Menu Principal  
+• ${prefix}menuadm - Menu Admin
+• ${prefix}menudono - Menu Dono
+• ${prefix}menupremium - Menu VIP
+• ${prefix}brincadeira - Brincadeiras
+• ${prefix}menulogos - Logos
+• ${prefix}menualteradores - Alteradores
+• ${prefix}menuefeitos - Efeitos
+• ${prefix}semprefixo - Sem Prefixo
+• ${prefix}menu18 - Menu +18
+• ${prefix}hentai - Hentai
+
+*ℹ️ INFORMATIVOS:*
+• ${prefix}ping - Velocidade
+• ${prefix}perfil - Seu Perfil
+• ${prefix}me - Sua Conta
+• ${prefix}criador - Contato Criador
+• ${prefix}dono - Contato Dono
+
+> © 𝚂𝙾𝙵𝚃𝚆𝙰𝚁𝙴 𝚇`;
+
     await miwa.sendMessage(from, {
       image: { url: ftlogo.ftmenu },
-      caption: `⟅✨ 𝐁𝐄𝐌-𝑽𝑰𝑵𝑫𝐎 (𝐀) , ${pushname}! 🌸✨⟆
-┏╾ׁ═✿࡙╾ᷓ═╼֡͜❀⃘໋֢֓🩵⃘໋ᩚ᳕֢֓❀֡͜╾═╼࡙ᷓ✿࡙═╼┓
-┃࣪ ╭┈ׅ᳝┉۪࣮᪲۟۫─ׅ͚᷂࠭━⵿໋݊┅᮫ׅ᳝۫🩵࣭࣪࣪┅⵿᳝۟━໋ׅ࣪࣪─໋͚ׅ۪֘┉᳝᪲┈᩿࣪╮
-┃࣪ ┃֪࣪ׄ🩵 ్మాై𝚄𝚂𝙴𝚁: ${pushname}
-┃࣪ ┃֪࣪ׄ❄️ ్మాై𝙽𝙾𝙼𝙴: ${NomeDoBot}
-┃࣪ ┃֪࣪ׄ🤴 ్మాై𝙳𝙾𝙽𝙾: ${ownerName} 
-┃࣪ ┃֪࣪ׄ🦠 ్మాై𝙿𝚁𝙴𝙵𝙸𝚇𝙾: [ ${prefix} ]
-┃࣪ ┃֪࣪ׄ🤖 ్మాై𝚅𝙴𝚁𝚂𝙰̃𝙾: ${versão}
-┃࣪ ┃֪࣪ׄ📱 ్మాై𝙳𝙰𝚃𝙰: ${date}
-┃࣪ ┃֪࣪ׄ⏰ ్మాై𝙷𝙾𝚁𝙰: ${hora}
-┃࣪ ┃֪࣪ׄ💎 ్మాై𝚅𝙸𝙿?: ${isChpremium}
-┃࣪ ╰┈ׅׅ┉۪࣮᪲۟۫─ׅ͚᷂࠭━⵿໋݊┅᮫ׅ᳝۫۟🩵࣭࣪࣪┅⵿᳝۟━໋ׅ࣪࣪─໋͚ׅ۪֘┉᳝᪲┈᩿࣪╯
-┗╾ׁ═✿࡙╾ᷓ═╼֡͜❀⃘໋֢֓🩵⃘໋ᩚ᳕֢֓❀֡͜╾═╼࡙ᷓ✿࡙═╼┛`,
-      footer: '> © 𝚂𝙾𝙵𝚃𝚆𝙰𝚁𝙴 𝚇 ',
-      contextInfo: {
-        participant: null,
-        mentionedJid: null,
-      },
-      buttons: [
-        {
-          buttonId: `${prefix}criador`,
-          buttonText: { displayText: '💦 𝙲𝚁𝙸𝙰𝙳𝙾𝚁 💦' },
-          type: 2, // URL button
-          url: 'https://whatsapp.com/channel/0029Va6riekH5JLwLUFI7P2B',
-        },
-        {
-          buttonId: 'action',
-          buttonText: { displayText: '❄ 𝙻𝙸𝚂𝚃 𝙼𝙴𝙽𝚄 ❄' },
-          type: 4, // Native flow button
-          nativeFlowInfo: {
-            name: 'single_select',
-            paramsJson: JSON.stringify({
-              title: '🌊 𝙻𝙸𝚂𝚃𝙰 𝙼𝙴𝙽𝚄 🌊',
-              sections: [
-                {
-                  title: '𝙼𝙴𝚄 𝙲𝚁𝙸𝙰𝙳𝙾𝚁',
-                  highlight_label: '𝚂𝙾𝙽𝙾',
-                  rows: [{ title: '｟ ⚜️ 𝙼𝙴𝚄 𝙲𝚁𝙸𝙰𝙳𝙾𝚁 ⚜️ 〙', description: '𝚌𝚘𝚗𝚝𝚊𝚝𝚘 𝚍𝚘 𝙲𝚛𝚒𝚊𝚍𝚘𝚛 𝚍𝚘 𝚋𝚘𝚝', id: `${prefix}criador` }],
-                },
-                {
-                  title: '𝙼𝙴𝚄 𝙳𝙾𝙽𝙾',
-                  highlight_label: '𝙿𝚁𝙴𝙶𝚄𝙸𝙲̧𝙰',
-                  rows: [{ title: '｟ 🔆 𝙼𝙴𝚄 𝙳𝙾𝙽𝙾 🔆 ｠', description: '𝚌𝚘𝚗𝚝𝚊𝚝𝚘 𝚍𝚘 𝚍𝚘𝚗𝚘 𝚋𝚘𝚝', id: `${prefix}dono` }],
-                },
-                {
-                  title: '𝙼𝙴𝙽𝚄𝚂 𝙳𝙰 𝙼𝙸𝚆𝙰 𝙱𝙾𝚃',
-                  highlight_label: '𝙾𝙵𝙵',
-                  rows: [
-                    { title: '｟ ❄ 𝙼𝙴𝙽𝚄 𝙱𝙰𝚂𝙸𝙲𝙾 ❄ ｠', description: '𝚖𝚎𝚗𝚞 𝚙𝚛𝚒𝚗𝚌𝚒𝚙𝚊𝚕', id: `${prefix}menub` },
-                    { title: '｟ 💧 𝙼𝙴𝙽𝚄 𝙿𝚁𝙸𝙽𝙲𝙸𝙿𝙰𝙻💧 ｠', description: '𝚖𝚎𝚗𝚞 𝚙𝚛𝚒𝚗𝚌𝚒𝚙𝚊𝚕', id: `${prefix}menup` },
-                    { title: '｟ 🔱 𝙼𝙴𝙽𝚄 𝙰𝙳𝙼 🔱 ｠', description: '𝚖𝚎𝚗𝚞 𝚙𝚊𝚛𝚊 𝚊𝚍𝚖𝚜', id: `${prefix}MenuAdm` },
-                    { title: '｟ 👑 𝙼𝙴𝙽𝚄 𝙳𝙾𝙽𝙾 👑 ｠', description: '𝚖𝚎𝚗𝚞 𝚍𝚘𝚗𝚘', id: `${prefix}menudono` },
-                    { title: '｟ 💎 𝙼𝙴𝙽𝚄 𝚅𝙸𝙿 💎 ｠', description: '𝚊𝚙𝚎𝚗𝚊𝚜 𝚞𝚜𝚞𝚊́𝚛𝚒𝚘𝚜 𝚟𝚒𝚙', id: `${prefix}menupremium` },
-                    { title: '｟ 🎮 𝙼𝙴𝙽𝚄 𝙱𝚁𝙸𝙽𝙲𝙰𝙳𝙴𝙸𝚁𝙰𝚂 🎮 ｠', description: '𝚖𝚎𝚗𝚞 𝚙𝚊𝚛𝚊 𝚋𝚛𝚒𝚗𝚌𝚊𝚍𝚎𝚒𝚛𝚊𝚜', id: `${prefix}Brincadeira` },
-                    { title: '｟ 🌌 𝙼𝙴𝙽𝚄 𝙻𝙾𝙶𝙾 🌌 ｠', description: 'peça 𝚏𝚘𝚝𝚘𝚜 𝚊𝚚𝚞𝚒', id: `${prefix}Menulogos` },
-                    { title: '｟ 🫧 𝙼𝙴𝙽𝚄 𝙰𝙻𝚃𝙴𝚁𝙰𝙳𝙾𝚁𝙴𝚂 🫧 ｠', description: '𝙼𝚄𝙳𝙴 𝚂𝙴𝚄𝚂 𝙰𝚄𝙳𝙸𝙾𝚂 𝙰𝚀𝚄𝙸', id: `${prefix}menualteradores` },
-                    { title: '｟ 📸 𝙼𝙴𝙽𝚄 𝙴𝙵𝙴𝙸𝚃𝙾𝚂 📸 ｠', description: '𝚖𝚞𝚍𝚎 𝚜𝚞𝚊𝚜 𝚏𝚘𝚝𝚘𝚜 𝚊𝚚𝚞𝚒', id: `${prefix}menuefeitos` },
-                    { title: '｟  𝙼𝙴𝙽𝚄 𝚂𝙴𝙼 𝙿𝚁𝙴𝙵𝙸𝚇𝙾  ｠', description: '𝚌𝚘𝚖𝚊𝚗𝚍𝚘𝚜 𝚜𝚎𝚖 𝚙𝚛𝚎𝚏𝚒𝚡𝚘', id: `${prefix}semprefixo` },
-                    { title: '｟ 🔞 𝙼𝙴𝙽𝚄 +𝟷𝟾 🔞 ｠', description: '𝚌𝚘𝚖𝚊𝚗𝚍𝚘𝚜 + 𝟷𝟾 𝚛𝚎𝚊𝚒𝚜', id: `${prefix}menu18` }, 
-                    { title: '｟ 🔞 𝙼𝙴𝙽𝚄 𝙷𝙴𝙽𝚃𝙰𝙸 🔞 ｠', description: '𝚌𝚘𝚖𝚊𝚗𝚍𝚘𝚜 +𝟷𝟾 𝚊𝚗𝚒𝚖𝚎', id: `${prefix}hentai` },
-                  ],
-                },
-                {
-                  title: 'ℹ️ 𝙸𝚗𝚏𝚘𝚛𝚖𝚊𝚝𝚒𝚟𝚘𝚜',
-                  highlight_label: '𝙳𝙾𝚁𝙼𝙸𝚁',
-                  rows: [{ title: '｟ ⚡ 𝙿𝙸𝙽𝙶 ⚡ ｠', description: '𝚅𝙴𝙻𝙾𝙲𝙸𝙳𝙰𝙳𝙴 𝙳𝙰 𝙱𝙾𝚃', id: `${prefix}ping` },
-                    { title: '｟ 👻 𝙿𝙴𝚁𝙵𝙸𝙻 👻 ｠', description: '𝚂𝙴𝚄 𝙿𝙴𝚁𝙵𝙸𝙻 𝙰𝚀𝚄𝙸', id: `${prefix}perfil` },
-                    { title: '｟ 🤑 𝙲𝙾𝙽𝚃𝙰 🤑 ｠', description: '𝚂𝚄𝙰𝚂 𝙸𝙽𝙵𝙾𝚁𝙼𝙰𝙲̧𝙾̃𝙴𝚂 𝙰𝚀𝚄𝙸', id: `${prefix}me` },
-                    { title: '｟ 💸 𝙻𝙾𝙹𝙸𝙽𝙷𝙰 💸 ｠', description: '𝚊 𝚕𝚘𝚓𝚒𝚗𝚑𝚊 𝚍𝚊 𝚋𝚘𝚝', id: `${prefix}lojinha` },     
-                  ],
-                },
-              ],
-            }),
-          },
-        },
-      ],
-      headerType: 4,
-      viewOnce: true,
-    }, { quoted: info });
-  } else {
-    await miwa.sendMessage(from, {
-      image: { url: ftlogo.ftmenu },
-      caption: linguagem.menuPrincipal(prefix),
-      mentions: [sender],
-      viewOnce: true, // Added for consistency
+      caption: menuText,
+      mentions: [sender]
     }, { quoted: selokawa });
+    
+  } catch (error) {
+    console.log('Erro no menu:', error);
+    // Fallback para menu de texto simples
+    try {
+      await miwa.sendMessage(from, {
+        image: { url: ftlogo.ftmenu },
+        caption: linguagem.menuPrincipal(prefix),
+        mentions: [sender]
+      }, { quoted: selokawa });
+    } catch (e2) {
+      await reply(linguagem.menuPrincipal(prefix));
+    }
   }
   break;
 
